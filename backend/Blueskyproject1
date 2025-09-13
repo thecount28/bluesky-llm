@@ -1,0 +1,16 @@
+from atproto import Client
+
+HANDLE = 'aamras.bsky.social'       # your Bluesky handle
+APP_PASSWORD = 'qh4y-3rmo-4uco-otmp'       # app password
+
+client = Client()
+client.login(HANDLE, APP_PASSWORD)
+
+profile = client.get_profile(HANDLE)
+print("My profile:", profile)
+
+other = client.get_profile('atproto.com')
+print("Other profile:", other)
+
+multi = client.get_profiles([HANDLE, 'atproto.com'])
+print("Multiple profiles:", multi)

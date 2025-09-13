@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+env/
+venv/
+bluesky-venv/
+*.env
+
+# IDEs
+.vscode/
+.idea/
+
+# Database / caches
+*.db
+*.sqlite3
+*.log
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
